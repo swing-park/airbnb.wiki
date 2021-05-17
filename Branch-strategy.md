@@ -1,3 +1,9 @@
 ## 👉 branch convention
 
-[→ 브랜치 정의](https://www.notion.so/e581ceec7dd1455492628a3a173648b4)
+|Branch|User|Description|
+|---|---|---|
+|team-08|Marco,Swing,Lia|BE,FE,IOS 통합 브랜치|
+|dev-frontend|Swing|FE의 개발 브랜치|
+|dev-backend|Marco|BE의 개발 브랜치|
+|dev-ios|Lia|IOS의 개발 브랜치|
+|feature-something|Marco,Swing,Lia|feature 브랜치 (뒤에는 작업명)|
