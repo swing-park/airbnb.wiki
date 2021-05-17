@@ -1,6 +1,14 @@
 ## 👉 Commit Convention
 
-|Commit 종류|이모지|Commit 타입|설명|
+### Commit Header
+- {commit header}: {commit title} (#{issue number})
+- EX ) feat: ✨Something (#1)
+
+### Commit Body
+- 한글,영어 상관없이 상세하게 !
+
+
+|Commit header 종류|이모지|Commit 타입|설명|
 |-----------|--------------|----------|-------------------|
 |New Feature|✨`:sparkles:`|feat:| 새로운 기능에 대한 커밋 |
 |Chore|🔧`:wrench:` |chore:| 자잘한 수정에 대한 커밋
