@@ -1,4 +1,4 @@
-## Git Convention
+## 👉 Commit Convention
 
 |Commit 종류|이모지|Commit 타입|설명|
 |-----------|--------------|----------|-------------------|
