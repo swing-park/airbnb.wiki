@@ -1,3 +1,1 @@
-![erd](https://user-images.githubusercontent.com/73640185/118599124-093aa280-b7ea-11eb-806c-ccb1274ad421.png)
-
-resrvation, wish_list테이블 user_id varchar(45)로 변경
+![erd1](https://user-images.githubusercontent.com/73640185/118604524-3be79980-b7f0-11eb-89c1-de176106656f.png)
